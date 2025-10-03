@@ -1,0 +1,194 @@
+[23:45:37] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[23:45:37] [ServerMain/INFO]: Loaded 1407 recipes
+[23:45:38] [Server thread/INFO]: Starting minecraft server version 1.21.8
+[23:45:38] [Server thread/INFO]: Loading properties
+[23:45:38] [Server thread/INFO]: This server is running CraftBukkit version 4534-Spigot-7c52c66-65f1f11 (MC: 1.21.8) (Implementing API version 1.21.8-R0.1-SNAPSHOT)
+[23:45:38] [Server thread/INFO]: *** This version of Spigot contains changes to some enums. If you notice that plugins no longer work after updating, please report this to the developers of those plugins first. ***
+[23:45:38] [Server thread/INFO]: *** If you cannot update those plugins, you can try setting `settings.compatibility.enum-compatibility-mode` to `true` in `bukkit.yml`. ***
+[23:45:38] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[23:45:38] [Server thread/INFO]: Using 4 threads for Netty based IO
+[23:45:38] [Server thread/INFO]: Debug logging is disabled
+[23:45:38] [Server thread/INFO]: Default game type: SURVIVAL
+[23:45:38] [Server thread/INFO]: Generating keypair
+[23:45:38] [Server thread/INFO]: Starting Minecraft server on *:25565
+[23:45:38] [Server thread/INFO]: Using default channel type
+[23:45:38] [Server thread/INFO]: [floodgate] Loading floodgate v2.2.5-SNAPSHOT (b120-0a8cba0)
+[23:45:38] [Server thread/INFO]: [floodgate] Floodgate pris 196ms à se lancer
+[23:45:38] [Server thread/INFO]: [Geyser-Spigot] Loading Geyser-Spigot v2.8.4-SNAPSHOT
+[23:45:38] [Server thread/INFO]: [Geyser-Spigot] Chargement des extensions...
+[23:45:38] [Server thread/INFO]: [Geyser-Spigot] 0 extension(s) chargé(s)
+[23:45:38] [Server thread/INFO]: Preparing level "world"
+[23:45:38] [Server thread/INFO]: -------- World Settings For [world] --------
+[23:45:38] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[23:45:38] [Server thread/INFO]: View Distance: 10
+[23:45:38] [Server thread/INFO]: Simulation Distance: 10
+[23:45:38] [Server thread/INFO]: Item Despawn Rate: 6000
+[23:45:38] [Server thread/INFO]: Item Merge Radius: 2.5
+[23:45:38] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[23:45:38] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[23:45:38] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[23:45:38] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[23:45:38] [Server thread/INFO]: Experience Merge Radius: 3.0
+[23:45:38] [Server thread/INFO]: Mob Spawn Range: 6
+[23:45:38] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
+[23:45:38] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Cane Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Melon Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Potato Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Vine Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[23:45:38] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[23:45:38] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[23:45:38] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[23:45:38] [Server thread/INFO]: Max TNT Explosions: 100
+[23:45:39] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[23:45:39] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[23:45:39] [Server thread/INFO]: View Distance: 10
+[23:45:39] [Server thread/INFO]: Simulation Distance: 10
+[23:45:39] [Server thread/INFO]: Item Despawn Rate: 6000
+[23:45:39] [Server thread/INFO]: Item Merge Radius: 2.5
+[23:45:39] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[23:45:39] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[23:45:39] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[23:45:39] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[23:45:39] [Server thread/INFO]: Experience Merge Radius: 3.0
+[23:45:39] [Server thread/INFO]: Mob Spawn Range: 6
+[23:45:39] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
+[23:45:39] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Cane Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Melon Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Potato Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Vine Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[23:45:39] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[23:45:39] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[23:45:39] [Server thread/INFO]: Max TNT Explosions: 100
+[23:45:39] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[23:45:39] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[23:45:39] [Server thread/INFO]: View Distance: 10
+[23:45:39] [Server thread/INFO]: Simulation Distance: 10
+[23:45:39] [Server thread/INFO]: Item Despawn Rate: 6000
+[23:45:39] [Server thread/INFO]: Item Merge Radius: 2.5
+[23:45:39] [Server thread/INFO]: Arrow Despawn Rate: 1200 Trident Respawn Rate:1200
+[23:45:39] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Di 128 / Other 64
+[23:45:39] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1 Hopper Can Load Chunks: false
+[23:45:39] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313 Ocean: 14357621 Shipwreck: 165745295 End City: 10387313 Slime: 987234911 Nether: 30084232 Mansion: 10387319 Fossil: 14357921 Portal: 34222645
+[23:45:39] [Server thread/INFO]: Experience Merge Radius: 3.0
+[23:45:39] [Server thread/INFO]: Mob Spawn Range: 6
+[23:45:39] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true / Isa false
+[23:45:39] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Cane Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Melon Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Potato Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Vine Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: TwistingVines Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: WeepingVines Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: CaveVines Growth Modifier: 100%
+[23:45:39] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[23:45:39] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[23:45:39] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[23:45:39] [Server thread/INFO]: Max TNT Explosions: 100
+[23:45:39] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[23:45:39] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:45:39] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[23:45:39] [Server thread/INFO]: Time elapsed: 728 ms
+[23:45:39] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[23:45:39] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[23:45:39] [Server thread/INFO]: Time elapsed: 74 ms
+[23:45:39] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[23:45:39] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[23:45:39] [Server thread/INFO]: Time elapsed: 29 ms
+[23:45:39] [Server thread/INFO]: [floodgate] Enabling floodgate v2.2.5-SNAPSHOT (b120-0a8cba0)
+[23:45:40] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.8.4-SNAPSHOT
+[23:45:40] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[23:45:40] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[23:45:40] [Server thread/INFO]: [Geyser-Spigot] 
+[23:45:40] [Server thread/INFO]: [Geyser-Spigot] Chargement Geyser version 2.8.4-b946 (git-master-4297996)
+[23:45:40] [Server thread/INFO]: [Geyser-Spigot] 
+[23:45:40] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[23:45:41] [Server thread/INFO]: [Geyser-Spigot] Geyser a démarré sur le port UDP 19132
+[23:45:41] [Server thread/INFO]: [Geyser-Spigot] Terminé (1,34s) ! Exécutez /geyser help pour de l'aide !
+[23:45:41] [Server thread/INFO]: Done (2.934s)! For help, type "help"
+[23:46:10] [Server thread/INFO]: ---- Affiche l'aide pour : Geyser (Page 1/1) ----[m
+[23:46:10] [Server thread/INFO]: [0;33;1m/geyser connectiontest[0;37;1m: Teste si votre serveur est joignable par d'autres joueurs[m
+[23:46:10] [Server thread/INFO]: [0;33;1m/geyser dump[0;37;1m: Vide les informations de débogage de Geyser pour les rapports de bogues.[m
+[23:46:10] [Server thread/INFO]: [0;33;1m/geyser help[0;37;1m: Affiche l'aide pour toutes les commandes enregistrées.[m
+[23:46:10] [Server thread/INFO]: [0;33;1m/geyser list[0;37;1m: Liste tous les joueurs connectés via Geyser.[m
+[23:46:10] [Server thread/INFO]: [0;33;1m/geyser reload[0;37;1m: Recharge les configurations de Geyser. Expulse tous les joueurs quand cette commande est utilisée ![m
+[23:46:10] [Server thread/INFO]: [0;33;1m/geyser version[0;37;1m: Affiche la version actuelle de Geyser et vérifie les mises à jour.[m
+[23:46:16] [Server thread/INFO]: ---- Affiche l'aide pour : Geyser (Page 1/1) ----[m
+[23:46:16] [Server thread/INFO]: [0;33;1m/geyser connectiontest[0;37;1m: Teste si votre serveur est joignable par d'autres joueurs[m
+[23:46:16] [Server thread/INFO]: [0;33;1m/geyser dump[0;37;1m: Vide les informations de débogage de Geyser pour les rapports de bogues.[m
+[23:46:16] [Server thread/INFO]: [0;33;1m/geyser help[0;37;1m: Affiche l'aide pour toutes les commandes enregistrées.[m
+[23:46:16] [Server thread/INFO]: [0;33;1m/geyser list[0;37;1m: Liste tous les joueurs connectés via Geyser.[m
+[23:46:16] [Server thread/INFO]: [0;33;1m/geyser reload[0;37;1m: Recharge les configurations de Geyser. Expulse tous les joueurs quand cette commande est utilisée ![m
+[23:46:16] [Server thread/INFO]: [0;33;1m/geyser version[0;37;1m: Affiche la version actuelle de Geyser et vérifie les mises à jour.[m
+[23:46:38] [Server thread/INFO]: Syntaxe de commande invalide. La syntaxe correcte est : geyser connectiontest <address> [port][m
+[23:46:41] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[23:47:32] [Server thread/INFO]: [0;33;1mJoueurs en ligne (0) : [0;37;1m[m
+[23:47:42] [Server thread/INFO]: Syntaxe de commande invalide. La syntaxe correcte est : geyser connectiontest <address> [port][m
+[23:47:56] [User Authenticator #1/INFO]: UUID of player Kwakature is 0e9646a6-c17e-499a-a424-8a1a259ad636
+[23:47:56] [Server thread/INFO]: Kwakature joined the game
+[23:47:56] [Server thread/INFO]: Kwakature[/127.0.0.1:56301] logged in with entity id 80 at ([world]-51.732678337100076, 101.0, 36.49085160229791)
+[23:48:04] [Server thread/INFO]: Made Kwakature a server operator
+[23:48:16] [Server thread/INFO]: Kwakature issued server command: /gamemode creative
+[23:48:16] [Server thread/INFO]: [Kwakature: Set own game mode to Creative Mode]
+[23:48:26] [Server thread/INFO]: Kwakature issued server command: /geyser connectiontest
+[23:48:38] [Server thread/INFO]: Kwakature issued server command: /geyser
+[23:48:48] [Server thread/INFO]: Kwakature issued server command: /geyser version
+[23:49:22] [Server thread/INFO]: Kwakature lost connection: Disconnected
+[23:49:22] [Server thread/INFO]: Kwakature left the game
+[23:49:28] [Server thread/INFO]: Stopping the server
+[23:49:28] [Server thread/INFO]: Stopping server
+[23:49:28] [Server thread/INFO]: [Geyser-Spigot] Disabling Geyser-Spigot v2.8.4-SNAPSHOT
+[23:49:28] [Server thread/INFO]: [Geyser-Spigot] Arrêt de Geyser.
+[23:49:28] [Server thread/INFO]: [Geyser-Spigot] L'arrêt de Geyser a réussi.
+[23:49:28] [Server thread/INFO]: [floodgate] Disabling floodgate v2.2.5-SNAPSHOT (b120-0a8cba0)
+[23:49:28] [Server thread/INFO]: Saving players
+[23:49:29] [WebSocketConnectReadThread-86/INFO]: [Geyser-Spigot] The skin uploader has been closed
+[23:49:29] [Server thread/INFO]: Saving worlds
+[23:49:29] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[23:49:29] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[23:49:29] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[23:49:29] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[23:49:29] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[23:49:29] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[23:49:29] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
